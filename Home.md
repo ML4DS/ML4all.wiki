@@ -13,3 +13,7 @@ A student version including exercises is missed.
 The first part of the notebook needs some simple illustrative example accompanying the explanation of the general procedure to design Bayesian Regression algorithms. As it is, the explanations seem too much abstract and likely difficult to follow for the students. A simple 1-d example may help.
 
 Some rewriting is also needed. In particular, sec. 2.1 must be reorganized. Sec. 2.1.1, about the prior distribution could be moved before the discussion about priors.
+
+## R6. GPs.
+
+A student version including exercises is missed
