@@ -17,3 +17,8 @@ Some rewriting is also needed. In particular, sec. 2.1 must be reorganized. Sec.
 ## R6. GPs.
 
 A student version including exercises is missed
+
+## LabR1
+
+The data matrix including a column with ones is named ${\bf X}$. Maybe it should be named ${\bf Z}
+$, as in the notebooks
